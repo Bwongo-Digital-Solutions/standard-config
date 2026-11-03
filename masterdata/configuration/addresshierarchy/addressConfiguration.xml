@@ -1,46 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <addressConfiguration>
   <wipe>true</wipe>
   <addressComponents>
     <addressComponent>
-      <field>STATE_PROVINCE</field>
-      <nameMapping>State</nameMapping>
+      <field>COUNTRY</field>
+      <nameMapping>Country</nameMapping>
       <sizeMapping>40</sizeMapping>
-      <requiredInHierarchy>false</requiredInHierarchy>
+      <elementDefault>Uganda</elementDefault>
+      <requiredInHierarchy>true</requiredInHierarchy>
     </addressComponent>
     <addressComponent>
       <field>COUNTY_DISTRICT</field>
       <nameMapping>District</nameMapping>
       <sizeMapping>40</sizeMapping>
-      <requiredInHierarchy>false</requiredInHierarchy>
+      <requiredInHierarchy>true</requiredInHierarchy>
     </addressComponent>
     <addressComponent>
-      <field>POSTAL_CODE</field>
-      <nameMapping>Pin Code</nameMapping>
+      <field>STATE_PROVINCE</field>
+      <nameMapping>County</nameMapping>
       <sizeMapping>40</sizeMapping>
-      <requiredInHierarchy>false</requiredInHierarchy>
+      <requiredInHierarchy>true</requiredInHierarchy>
     </addressComponent>
     <addressComponent>
-      <field>City_village</field>
-      <nameMapping>City/Village</nameMapping>
-      <sizeMapping>40</sizeMapping>
-      <requiredInHierarchy>false</requiredInHierarchy>
+      <field>ADDRESS_3</field>
+      <nameMapping>Sub-county</nameMapping>
+      <sizeMapping>60</sizeMapping>
+      <requiredInHierarchy>true</requiredInHierarchy>
     </addressComponent>
     <addressComponent>
-      <field>ADDRESS_2</field>
-      <nameMapping>Locality/Sector</nameMapping>
-      <sizeMapping>40</sizeMapping>
-      <requiredInHierarchy>false</requiredInHierarchy>
+      <field>ADDRESS_4</field>
+      <nameMapping>Parish</nameMapping>
+      <sizeMapping>60</sizeMapping>
+      <requiredInHierarchy>true</requiredInHierarchy>
     </addressComponent>
     <addressComponent>
-      <field>ADDRESS_1</field>
-      <nameMapping>House number/Flat number</nameMapping>
-      <sizeMapping>40</sizeMapping>
-      <requiredInHierarchy>false</requiredInHierarchy>
+      <field>ADDRESS_5</field>
+      <nameMapping>Village</nameMapping>
+      <sizeMapping>60</sizeMapping>
+      <requiredInHierarchy>true</requiredInHierarchy>
     </addressComponent>
   </addressComponents>
+  <lineByLineFormat>
+    <string>country</string>
+    <string>countyDistrict</string>
+    <string>stateProvince</string>
+    <string>address3</string>
+    <string>address4</string>
+    <string>address5</string>
+  </lineByLineFormat>
   <addressHierarchyFile>
     <filename>addresshierarchy.csv</filename>
     <entryDelimiter>,</entryDelimiter>
-    <identifierDelimiter>%</identifierDelimiter>
+    <identifierDelimiter>^</identifierDelimiter>
   </addressHierarchyFile>
 </addressConfiguration>

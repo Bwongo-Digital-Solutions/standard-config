@@ -1,6 +1,6 @@
 {
 	"homePage": {
-		"header_text": "<b>WELCOME TO<br />BAHMNI EMR & HOSPITAL SERVICE",
+		"header_text": "<font face='Arial' size='5' color='#040278'><b>WELCOME TO<br />ClinicEMR - Hospital Management Systems</b></font>",
 		"logo": "/bahmni_config/openmrs/apps/home/logo.png",
 		"title_text": " "
 	},
@@ -18,6 +18,13 @@
 			"name": "clinicalService",
 			"title": "Clinical Service",
 			"logo": "/bahmni/images/app.png",
+			"link": "/bahmni/home"
+		},
+		{
+			"enabled": true,
+			"name": "clinicalService",
+			"title": "Clinical Service V2",
+			"logo": "/bahmni/images/app.png",
 			"link": "/bahmni-v2/home"
 		},
 		{
@@ -30,7 +37,7 @@
 		{
 			"enabled": true,
 			"name": "odoo",
-			"title": "Stock Inventory & Billing",
+			"title": "Pharmacy, Inventory & Billing",
 			"logo": "/bahmni/images/bills.png",
 			"linkPrefix": "erp"
 		},
