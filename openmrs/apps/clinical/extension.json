@@ -74,7 +74,7 @@
     "extensionParams": {
       "searchHandler": "emrapi.sqlSearch.activePatients",
       "translationKey": "MODULE_LABEL_ACTIVE_KEY",
-      "forwardUrl": "/bahmni-v2/clinical/{{patientUuid}}"
+      "forwardUrl": "#/default/patient/{{patientUuid}}/dashboard"
     },
     "label": "Active",
     "order": 1,
@@ -163,7 +163,7 @@
     "type": "config",
     "extensionParams": {
       "translationKey": "MODULE_LABEL_ALL_KEY",
-      "forwardUrl": "/bahmni-v2/clinical/{{patientUuid}}"
+      "forwardUrl": "#/default/patient/{{patientUuid}}/dashboard"
     },
     "label": "All",
     "order": 8,
