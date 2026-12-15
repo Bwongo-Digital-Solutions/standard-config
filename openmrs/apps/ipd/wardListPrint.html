@@ -3,10 +3,15 @@
         size: A4 landscape;
     }
 
-    body {
-        font-family: sans-serif;
-        font-size: 10px;
-    }
+    body { font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: #17212b; }
+    .brand-row { display:flex; align-items:center; gap:14px; border-bottom:2px solid #1976D2; padding-bottom:8px; margin-bottom:8px; }
+    .brand-row img { width:145px; max-height:40px; object-fit:contain; }
+    .brand-copy h1 { font-size:18px; color:#0B3C49; margin:0 0 3px; }
+    .brand-copy h2 { font-size:13px; margin:0; font-weight:600; }
+    .bedStatus { display:flex; gap:28px; font-weight:600; margin-top:8px; }
+    table th { background:#0B3C49; color:#fff; padding:6px; }
+    table td { padding:5px; }
+    @media print { * { -webkit-print-color-adjust:exact; print-color-adjust:exact; } }
 
     .page-header {
         padding-bottom: 5px;
@@ -67,9 +72,12 @@
 
 <div class="container">
     <div class="page-header">
-        <div class="page-title">
-            <h1>Bed Management</h1>
-            <h2>Ward name: {{wardName}}</h2>
+        <div class="brand-row">
+            <img src="/bahmni_config/openmrs/apps/home/logo.png" alt="Eron Medical Services" />
+            <div class="brand-copy">
+                <h1>{{'REGISTRATION_INSTITUTION_NAME' | translate}}</h1>
+                <h2>Bed Management — Ward: {{wardName}}</h2>
+            </div>
         </div>
         <div class="bedStatus">
             <div>
