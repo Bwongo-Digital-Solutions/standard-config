@@ -83,7 +83,7 @@ h1, h2, h3 {
 /* line 58, print.scss */
 .print-table-right .logo {
   text-align: center;
-  width: 12mm;
+  width: 22mm;
   padding: 0px;
   margin: 0px;
   height: 12mm;
@@ -92,7 +92,7 @@ h1, h2, h3 {
 /* line 65, print.scss */
 .print-table-right-header {
   text-align: center;
-  width: 42mm;
+  width: 32mm;
   text-align: left;
   height: 12mm;
 }
