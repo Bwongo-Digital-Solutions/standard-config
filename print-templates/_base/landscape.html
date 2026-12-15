@@ -5,7 +5,7 @@
   <title>{% block title %}Document{% endblock %}</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; color: #111; background: #fff; }
+    body { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; color: #17212b; background: #fff; }
 
     .page {
       width: 297mm;
@@ -14,11 +14,16 @@
       padding: 10mm;
     }
 
-    .card-header { font-size: 13pt; font-weight: bold; text-align: center; margin-bottom: 8px; }
-    .card-facility { font-size: 10pt; text-align: center; margin-bottom: 12px; color: #444; }
+    .brand-card-header { display: flex; align-items: center; justify-content: center; gap: 12px; border-bottom: 2px solid #1976D2; padding-bottom: 8px; margin-bottom: 10px; }
+    .brand-card-header img { max-width: 135px; max-height: 42px; object-fit: contain; }
+    .brand-card-copy { text-align: left; }
+    .brand-card-copy .card-header { text-align: left; margin: 0; }
+    .brand-card-copy .card-facility { text-align: left; margin: 3px 0 0; }
+    .card-header { font-size: 15pt; font-weight: bold; text-align: center; margin-bottom: 8px; color: #0B3C49; }
+    .card-facility { font-size: 10pt; text-align: center; margin-bottom: 12px; color: #52616b; }
 
     .info-grid { width: 100%; border-collapse: collapse; }
-    .info-grid td { padding: 3px 10px; font-size: 9.5pt; }
+    .info-grid td { padding: 4px 10px; font-size: 9.5pt; }
     .info-grid td.label { font-weight: bold; color: #555; width: 35%; }
     .info-grid td.value { width: 65%; }
 
@@ -26,7 +31,9 @@
 
     @media print {
       @page { size: A4 landscape; margin: 10mm; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       body { background: white; }
+      tr, img { page-break-inside: avoid; }
     }
 
     {% block styles %}{% endblock %}
