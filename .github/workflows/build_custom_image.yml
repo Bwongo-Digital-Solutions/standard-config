@@ -4,14 +4,6 @@ on:
   push:
     branches:
       - eron-uganda-standard
-      - production
-    paths:
-      - "openmrs/**"
-      - "masterdata/**"
-      - "openelis/**"
-      - "print-templates/**"
-      - "package/docker/**"
-      - ".github/workflows/build_custom_image.yml"
   workflow_dispatch:
 
 permissions:
