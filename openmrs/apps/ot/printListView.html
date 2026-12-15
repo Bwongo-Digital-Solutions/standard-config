@@ -1,4 +1,18 @@
 <style>
+    @page { size: A4 landscape; margin: 12mm; }
+    body { font-family: Arial, Helvetica, sans-serif; color:#17212b; font-size:10px; }
+    .print-brand { display:flex; align-items:center; justify-content:center; gap:14px; border-bottom:2px solid #1976D2; padding-bottom:9px; margin-bottom:10px; }
+    .print-brand img { width:145px; max-height:40px; object-fit:contain; }
+    .print-brand-copy { text-align:left; }
+    .print-brand-copy strong { display:block; color:#0B3C49; font-size:16px; }
+    .print-brand-copy span { display:block; font-size:12px; margin-top:3px; }
+    table { width:100%; border-collapse:collapse; }
+    thead { display:table-header-group; }
+    tr { page-break-inside:avoid; }
+    table th { background:#0B3C49; color:#fff; padding:6px 4px; }
+    table td { padding:5px 4px; border:1px solid #cbd5dc; vertical-align:top; }
+    tbody tr:nth-child(even) { background:#f3f7f9; }
+    @media print { * { -webkit-print-color-adjust:exact; print-color-adjust:exact; } }
     h4, p {
         text-align: center;
     }
@@ -20,7 +34,13 @@
         min-width: 100px;
     }
 </style>
-<h4> OT Schedule</h4>
+<div class="print-brand">
+    <img src="/bahmni_config/openmrs/apps/home/logo.png" alt="Eron Medical Services" />
+    <div class="print-brand-copy">
+        <strong>{{'REGISTRATION_INSTITUTION_NAME' | translate}}</strong>
+        <span>OT Schedule</span>
+    </div>
+</div>
 <p ng-if="weekOrDay === 'day'">
     {{viewDate | date : 'dd MMM yyyy, EEE'}}
 </p>
