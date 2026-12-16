@@ -8,7 +8,7 @@
   ],
   "config": {
     "enableFormDraftFeature": true,
-    "homeUrl": "/bahmni-v2/home",
-    "enableCommandPalette": true
+    "homeUrl": "/bahmni/home/index.html",
+    "enableCommandPalette": false
   }
 }
