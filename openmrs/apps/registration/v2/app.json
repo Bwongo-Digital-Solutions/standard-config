@@ -175,7 +175,7 @@
       ],
       "extensionParams": {
         "type": "startVisit",
-        "url": "clinical/{{patientUuid}}",
+        "url": "/bahmni/clinical/index.html#/default/patient/{{patientUuid}}/dashboard",
         "order": 1
       }
     }
