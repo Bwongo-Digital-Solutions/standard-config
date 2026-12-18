@@ -86,9 +86,9 @@
                     "showDetailsButton":true
                 },
                 "prescriptionPrint":{
-                    "title": "Bahmni",
+                    "title": "Eron Medical Services",
                     "header": "Prescriptions",
-                    "logo": "../images/bahmniLogo.png"
+                    "logo": "/bahmni_config/openmrs/apps/home/eron-logo.png"
                 }
             },
             "radiology":{  
